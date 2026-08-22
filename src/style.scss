@@ -1,0 +1,196 @@
+/**
+ * Styles for some elements in swipe.js and in popups / popovers.
+ *
+ */
+
+:root {
+	--closecolor: #000; 
+}
+  
+ /* width */
+ ::-webkit-scrollbar {
+   width: 10px;
+ }
+ 
+ /* Track */
+ ::-webkit-scrollbar-track {
+   background: transparent; 
+ }
+  
+ /* Handle */
+ ::-webkit-scrollbar-thumb {
+   background: #ccc; 
+   border-radius: 5px;
+ }
+ 
+ /* Handle on hover */
+ ::-webkit-scrollbar-thumb:hover {
+   background: #aaa; 
+ }
+
+
+.wp-block-hollands-spoor-travels {
+	padding: 0;
+}
+
+.swiper-block {
+	width:100%;
+	height: 100dvh;
+	position: relative;
+	overflow: hidden;
+
+}
+.travels-map {
+	position: absolute;
+	width: 100%;
+	height: 100dvh;
+	background-color: #ccc;
+	z-index:1;
+}
+
+.swiper {
+	position: absolute;
+	width:100%;
+	// height: 170px;
+	bottom: -170px;
+	z-index: 2;
+	transition: bottom 0.3s;
+}
+
+.swiper.active {
+	bottom: 1em;
+}
+
+.swiper-slide {
+	width:170px;
+}
+
+.swiper-slide .carlicon {
+	transform: scale(0.8);
+	transition: transform 0.3s;
+}
+
+.swiper-slide-active .carlicon {
+	border:4px solid #fff;
+	transform: scale(1);
+}
+
+.carlicon {
+    width: 75%;
+	max-width: 150px;
+    margin: 10px auto;
+    text-align: center;
+    line-height: 0;
+	position: relative;
+	box-sizing: border-box;
+	box-shadow: 0 0 10px rgba(0,0,0,0.5);
+	border-radius: 10px;
+	overflow: hidden;
+
+}
+
+.carlicon img {
+	width: 100%;
+	height: auto;
+}
+
+
+.writer {
+	position: absolute;
+	height:1em;
+	bottom:0;
+	text-align: center;
+	background-color: #039;
+	color: #fff;
+	line-height: 1em;
+	width: 100%;
+	padding: 0.2em 0;
+
+	text-transform: uppercase;
+	font-weight: bold;
+	font-size: clamp(0.5em, 1.5vw, 1.2em);
+}
+
+
+/**
+* Beetje netjes in een hoekje
+*/
+  .ol-attribution {
+	display: none;
+  }
+
+  .travels-popups {
+	background-color: #fff;
+	position: relative;
+	top: 0.75em;
+	left:-2em;
+	padding:0.5em;
+	border-radius: 0.25em;
+	box-shadow: 0 0 10px rgba(0,0,0,0.5);
+	z-index:1;
+	display:none;
+	cursor: pointer;
+	min-width: 8em;
+  }
+
+.travels-popups.active {
+	display:block;
+  }
+
+  .travels-popups::after {
+	content: '';
+	position: absolute;
+	top: 0;
+	left: 2em;
+	width: 0;
+	height: 0;
+	border: 16px solid transparent;
+	border-bottom-color: #fff;
+	border-top: 0;
+	margin-left: -16px;
+	margin-top: -15px;
+  }
+
+  .popup_location {
+	font-size: 1.2em;
+	font-weight: bold;
+  }
+
+  .popup_person {
+	font-size:0.8em;
+	font-style: italic;
+	text-align: right;
+  }
+
+
+  .travels-popover-container {
+	z-index: 1;
+  }
+  .travels-popover {
+	box-sizing: border-box;
+z-index:2;
+  }
+
+  h3.popover-header {
+	margin-top:0;
+  }
+
+  .travels-popover .writer-image img {
+	width:100%;
+	height:auto;
+
+  }
+
+  .map-attribution {
+    position: absolute;
+    z-index: 1;
+    bottom: 0;
+    right: 0;
+    padding: 0.1em 0.5em;
+    font-size: 0.8em;
+    background: #fff;
+    opacity: 0.6;
+}
+
+  
+

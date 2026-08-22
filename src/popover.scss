@@ -1,0 +1,120 @@
+﻿:root {
+	--arrowcolor: #0cc; // Define the CSS variable globally
+  }
+
+.travels-popover {
+  padding:2em 2em 2em 2em;
+  background-color: #fff;
+  box-shadow: 0 0 10px rgba( 0, 0, 0, 0.5 );
+  height:80dvh;
+  width: 80dvw;
+  max-width: 600px;
+  border-radius: 0.5em;
+  display: flex;
+  flex-direction: column;
+}
+
+
+.travels-popover-close {
+  position: absolute;
+  right: 1em;
+  top: 1em;
+  width: 1em;
+  height: 1em;
+  opacity: 1;
+  cursor: pointer;
+}
+
+.travels-popover-close:hover {
+  opacity: 0.8;
+}
+
+.travels-popover-close:before, .travels-popover-close:after {
+  position: absolute;
+  left: 0.5em;
+  content: " ";
+  height: 1em;
+  width: 4px;
+  background-color: var(--closecolor);
+}
+.travels-popover-close:before {
+  transform: rotate(45deg);
+}
+.travels-popover-close:after {
+  transform: rotate(-45deg);
+}
+
+.travels-popover-title {
+  font-size: 2em;
+  font-weight: bold;
+  line-height: 1em;
+  margin-bottom: 1em;
+}
+
+.travels-popover-content {
+  width:100%;
+  height: 100%;
+  overflow-y: auto;
+  padding: 0 1em 0 0;
+}
+
+.travels-popover-content .wp-block-heading {
+  font-style: italic;
+  font-size: 0.85em;
+  margin: 0;
+  line-height: 1em;
+}
+
+.travels-popover-content p {
+  margin-top: 0.5em;
+  margin-bottom: 1.2em;
+}
+
+#travels-popover-pagination {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  top: 0.75em;
+  position: relative;
+}
+
+#travels-popover-pagination-prev {
+  
+  cursor: pointer;
+
+}
+#travels-popover-pagination-next {
+
+  cursor: pointer;
+
+}
+
+.travels-arrow {
+	border: solid var(--arrowcolor); 
+	border-width: 0 0.2em 0.2em 0;
+	display: inline-block;
+	padding: 0.25em;
+  }
+  
+  .travels-right {
+	transform: rotate(-45deg);
+	-webkit-transform: rotate(-45deg);
+  }
+  
+  .travels-left {
+	transform: rotate(135deg);
+	-webkit-transform: rotate(135deg);
+  }
+
+
+/*
+.travels-up {
+  transform: rotate(-135deg);
+  -webkit-transform: rotate(-135deg);
+}
+
+.travels-down {
+  transform: rotate(45deg);
+  -webkit-transform: rotate(45deg);
+}
+*/
